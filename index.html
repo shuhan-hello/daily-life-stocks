@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daily Life Stocks 生活股</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <h1>Daily Life Stocks 生活股</h1>
+
+    <!-- Rows of group buttons. app.js marks the selected one. -->
+    <div class="rows">
+      <section class="row">
+        <h2>Daily life</h2>
+        <div class="buttons">
+          <button type="button" class="group-button" data-group="food">食 Food</button>
+          <button type="button" class="group-button" data-group="clothing">衣 Clothing</button>
+          <button type="button" class="group-button" data-group="housing">住 Housing</button>
+          <button type="button" class="group-button" data-group="transport">行 Transport</button>
+          <button type="button" class="group-button" data-group="car">车 Car</button>
+        </div>
+      </section>
+
+      <section class="row">
+        <h2>Power</h2>
+        <div class="buttons">
+          <button type="button" class="group-button" data-group="oil">石油 Oil</button>
+          <button type="button" class="group-button" data-group="wind">风电 Wind</button>
+          <button type="button" class="group-button" data-group="solar">光伏 Solar</button>
+          <button type="button" class="group-button" data-group="electricity">电力 Electricity</button>
+          <button type="button" class="group-button" data-group="energy">能源 Energy</button>
+        </div>
+      </section>
+
+      <section class="row">
+        <h2>Technology</h2>
+        <div class="buttons">
+          <button type="button" class="group-button" data-group="ai">AI</button>
+          <button type="button" class="group-button" data-group="ai-cloud">AI云 AI cloud</button>
+          <button type="button" class="group-button" data-group="quantum">量子 Quantum</button>
+        </div>
+      </section>
+
+      <section class="row">
+        <h2>Aerospace industry</h2>
+        <div class="buttons">
+          <button type="button" class="group-button" data-group="aerospace">航空航天 Aerospace</button>
+        </div>
+      </section>
+
+      <section class="row">
+        <h2>Defense industry</h2>
+        <div class="buttons">
+          <button type="button" class="group-button" data-group="defense">国防 Defense</button>
+        </div>
+      </section>
+    </div>
+
+    <!-- The list title and companies change when a button is clicked. -->
+    <section class="list-section" aria-live="polite">
+      <h2 id="list-title">食 Food</h2>
+      <ul id="company-list" class="company-list"></ul>
+    </section>
+  </main>
+
+  <!-- data.js holds the companies. app.js draws them. -->
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

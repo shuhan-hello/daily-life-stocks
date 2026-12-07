@@ -1,0 +1,111 @@
+/* Simple page: title, three button rows, then the company list. */
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: #f6f3ee;
+  color: #1c1915;
+  line-height: 1.4;
+}
+
+.page {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 24px 16px 48px;
+}
+
+h1 {
+  margin: 0 0 24px;
+  font-size: 1.75rem;
+}
+
+.row {
+  margin-bottom: 16px;
+}
+
+.row h2 {
+  margin: 0 0 8px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #5c564c;
+}
+
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.group-button {
+  font: inherit;
+  font-size: 1rem;
+  padding: 10px 14px;
+  border: 1px solid #cfc6b8;
+  border-radius: 8px;
+  background: #fff;
+  color: #1c1915;
+  cursor: pointer;
+}
+
+.group-button.is-selected {
+  background: #1c1915;
+  border-color: #1c1915;
+  color: #fff;
+}
+
+.list-section {
+  margin-top: 8px;
+}
+
+#list-title {
+  margin: 24px 0 4px;
+  font-size: 1.25rem;
+}
+
+.company-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.company-list li {
+  display: grid;
+  grid-template-columns: 2rem 1fr;
+  gap: 2px 12px;
+  padding: 12px 0;
+  border-top: 1px solid #e4ddd2;
+}
+
+.rank {
+  font-weight: 700;
+}
+
+.name,
+.meta,
+.about {
+  margin: 0;
+}
+
+.name {
+  font-weight: 600;
+}
+
+.meta,
+.about {
+  grid-column: 2;
+}
+
+.meta {
+  color: #5c564c;
+}
+
+/* On a phone, stack the buttons. */
+@media (max-width: 600px) {
+  .buttons {
+    flex-direction: column;
+  }
+
+  .group-button {
+    width: 100%;
+  }
+}
