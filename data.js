@@ -6,8 +6,16 @@ var groups = [
     label: "食",
     english: "Food",
     companies: [
-      { rank: 1, name: "Test Noodle Co", ticker: "TNOD", country: "China", about: "Sells test noodles." },
-      { rank: 2, name: "Test Milk Co", ticker: "TMLK", country: "France", about: "Sells test milk." }
+      { rank: 1, name: "Coca-Cola", ticker: "KO", country: "USA", about: "Sells Coca-Cola and other soft drinks." },
+      { rank: 2, name: "Kweichow Moutai", ticker: "600519", country: "China", about: "Makes China's famous Moutai liquor." },
+      { rank: 3, name: "Nestlé", ticker: "NESN", country: "Switzerland", about: "Sells coffee, water, baby food, and snacks." },
+      { rank: 4, name: "PepsiCo", ticker: "PEP", country: "USA", about: "Sells Pepsi drinks and snack foods." },
+      { rank: 5, name: "AB InBev", ticker: "ABI", country: "Belgium", about: "Brews beer, including Budweiser." },
+      { rank: 6, name: "Monster Beverage", ticker: "MNST", country: "USA", about: "Sells Monster energy drinks." },
+      { rank: 7, name: "Mondelez", ticker: "MDLZ", country: "USA", about: "Sells snacks like Oreo and Cadbury." },
+      { rank: 8, name: "Nongfu Spring", ticker: "9633", country: "China", about: "Sells bottled water and drinks." },
+      { rank: 9, name: "Diageo", ticker: "DGE", country: "UK", about: "Makes spirits like Johnnie Walker and Guinness." },
+      { rank: 10, name: "Coca-Cola Europacific Partners", ticker: "CCEP", country: "UK", about: "Bottles and sells Coca-Cola drinks." }
     ]
   },
   {

@@ -132,11 +132,14 @@
       </section>
     </div>
 
-    <!-- The list title and companies change when a button is clicked. -->
-    <section class="list-section" aria-live="polite">
-      <h2 id="list-title">食 Food</h2>
-      <ul id="company-list" class="company-list"></ul>
-    </section>
+    <!-- The company list opens in a box on top of the page. -->
+    <div id="popup" class="popup" hidden>
+      <section class="popup-card" role="dialog" aria-modal="true" aria-labelledby="list-title">
+        <button type="button" id="popup-close" class="popup-close">Close</button>
+        <h2 id="list-title">食 Food</h2>
+        <ul id="company-list" class="company-list"></ul>
+      </section>
+    </div>
   </main>
 
   <!-- data.js holds the companies. app.js draws them. -->
