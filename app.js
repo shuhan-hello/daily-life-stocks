@@ -72,7 +72,8 @@ var ratePairs = [
   { code: "CHF", symbol: "CHFTWD=X" },
   { code: "CNY", symbol: "CNYTWD=X" },
   { code: "HKD", symbol: "HKDTWD=X" },
-  { code: "GBP", symbol: "GBPTWD=X" }
+  { code: "GBP", symbol: "GBPTWD=X" },
+  { code: "JPY", symbol: "JPYTWD=X" }
 ];
 
 // Change dollars, euros, and the rest into NT$.

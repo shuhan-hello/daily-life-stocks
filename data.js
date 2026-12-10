@@ -41,8 +41,16 @@ var groups = [
     label: "衣",
     english: "Clothing",
     companies: [
-      { rank: 1, name: "Test Shirt Co", ticker: "TSHR", country: "USA", about: "Makes test shirts." },
-      { rank: 2, name: "Test Shoe Co", ticker: "TSHO", country: "Italy", about: "Makes test shoes." }
+      { rank: 1, name: "LVMH", ticker: "MC", country: "France", about: "Sells Louis Vuiton, dior and other luxury fashions" },
+      { rank: 2, name: "Hermes", ticker: "RMS", country: "France", about: "Sells Hermes bags and other luxury goods" },
+      { rank: 3, name: "Inditex (Zara)", ticker: "ITX", country: "Spain", about: "Sells fast fashion at Zara, Bershka, and Massimo Dutti." },
+      { rank: 4, name: "Fast Retailing (Uniqlo)", ticker: "9983", country: "Japan", about: "Sells simple everyday clothes at Uniqlo and GU." },
+      { rank: 5, name: "Nike", ticker: "NKE", country: "USA", about: "Makes sports shoes and sportswear." },
+      { rank: 6, name: "adidas", ticker: "ADS", country: "Germany", about: "Makes sports shoes and sportswear with three stripes." },
+      { rank: 7, name: "Anta Sports", ticker: "2020", country: "China", about: "Makes sportswear and owns FILA China." },
+      { rank: 8, name: "Kering", ticker: "KER", country: "France", about: "Sells Gucci, Saint Laurent, and other luxury fashion." },
+      { rank: 9, name: "Lululemon", ticker: "LULU", country: "USA", about: "Makes yoga pants and athletic wear." },
+      { rank: 10, name: "Moncler", ticker: "MONC", country: "Italy", about: "Makes luxury puffer jackets." }
     ]
   },
   {
