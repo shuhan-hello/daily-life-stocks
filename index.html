@@ -2,13 +2,17 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f4f1eb">
   <title>Daily Life Stocks 生活股</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <main class="page">
-    <h1>Daily Life Stocks 生活股</h1>
+    <header class="top">
+      <h1>Daily Life Stocks 生活股</h1>
+      <p class="hint">Tap a group to open its companies.</p>
+    </header>
 
     <!-- Rows of group buttons. app.js marks the selected one. -->
     <div class="rows">
@@ -135,8 +139,10 @@
     <!-- The company list opens in a box on top of the page. -->
     <div id="popup" class="popup" hidden>
       <section class="popup-card" role="dialog" aria-modal="true" aria-labelledby="list-title">
-        <button type="button" id="popup-close" class="popup-close">Close</button>
-        <h2 id="list-title">食 Food</h2>
+        <div class="popup-bar">
+          <h2 id="list-title">食 Food</h2>
+          <button type="button" id="popup-close" class="popup-close">Close</button>
+        </div>
         <ul id="company-list" class="company-list"></ul>
       </section>
     </div>
