@@ -341,6 +341,11 @@ document.getElementById("popup").addEventListener("click", function (event) {
   if (event.target.id === "popup") closePopup();
 });
 
+// The Escape key closes the open list.
+document.addEventListener("keydown", function (event) {
+  if (event.key === "Escape") closePopup();
+});
+
 // Look up today's NT$ rates, then draw any prices that were waiting.
 function loadNtdRates() {
   var left = ratePairs.length;
