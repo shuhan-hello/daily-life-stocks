@@ -6,16 +6,16 @@ var groups = [
     label: "食",
     english: "Food",
     companies: [
-      { rank: 1, name: "Coca-Cola", ticker: "KO", country: "USA", about: "Sells Coca-Cola and other soft drinks." },
-      { rank: 2, name: "Kweichow Moutai", ticker: "600519", country: "China", about: "Makes China's famous Moutai liquor." },
-      { rank: 3, name: "Nestlé", ticker: "NESN", country: "Switzerland", about: "Sells coffee, water, baby food, and snacks." },
-      { rank: 4, name: "PepsiCo", ticker: "PEP", country: "USA", about: "Sells Pepsi drinks and snack foods." },
-      { rank: 5, name: "AB InBev", ticker: "ABI", country: "Belgium", about: "Brews beer, including Budweiser." },
-      { rank: 6, name: "Monster Beverage", ticker: "MNST", country: "USA", about: "Sells Monster energy drinks." },
-      { rank: 7, name: "Mondelez", ticker: "MDLZ", country: "USA", about: "Sells snacks like Oreo and Cadbury." },
-      { rank: 8, name: "Nongfu Spring", ticker: "9633", country: "China", about: "Sells bottled water and drinks." },
-      { rank: 9, name: "Diageo", ticker: "DGE", country: "UK", about: "Makes spirits like Johnnie Walker and Guinness." },
-      { rank: 10, name: "Coca-Cola Europacific Partners", ticker: "CCEP", country: "UK", about: "Bottles and sells Coca-Cola drinks." }
+      { rank: 1, name: "Coca-Cola", ticker: "KO", symbol: "KO", country: "USA", about: "Sells Coca-Cola and other soft drinks." },
+      { rank: 2, name: "Kweichow Moutai", ticker: "600519", symbol: "600519.SS", country: "China", about: "Makes China's famous Moutai liquor." },
+      { rank: 3, name: "Nestlé", ticker: "NESN", symbol: "NESN.SW", country: "Switzerland", about: "Sells coffee, water, baby food, and snacks." },
+      { rank: 4, name: "PepsiCo", ticker: "PEP", symbol: "PEP", country: "USA", about: "Sells Pepsi drinks and snack foods." },
+      { rank: 5, name: "AB InBev", ticker: "ABI", symbol: "ABI.BR", country: "Belgium", about: "Brews beer, including Budweiser." },
+      { rank: 6, name: "Monster Beverage", ticker: "MNST", symbol: "MNST", country: "USA", about: "Sells Monster energy drinks." },
+      { rank: 7, name: "Mondelez", ticker: "MDLZ", symbol: "MDLZ", country: "USA", about: "Sells snacks like Oreo and Cadbury." },
+      { rank: 8, name: "Nongfu Spring", ticker: "9633", symbol: "9633.HK", country: "China", about: "Sells bottled water and drinks." },
+      { rank: 9, name: "Diageo", ticker: "DGE", symbol: "DGE.L", country: "UK", about: "Makes spirits like Johnnie Walker and Guinness." },
+      { rank: 10, name: "Coca-Cola Europacific Partners", ticker: "CCEP", symbol: "CCEP", country: "UK", about: "Bottles and sells Coca-Cola drinks." }
     ]
   },
   {
@@ -41,8 +41,8 @@ var groups = [
     label: "衣",
     english: "Clothing",
     companies: [
-      { rank: 1, name: "LVMH", ticker: "MC", country: "France", about: "Sells Louis Vuiton, dior and other luxury fashions" },
-      { rank: 2, name: "Hermes", ticker: "RMS", country: "France", about: "Sells Hermes bags and other luxury goods" },
+      { rank: 1, name: "LVMH", ticker: "MC", country: "France", about: "Sells Louis Vuitton, Dior, and other luxury fashions." },
+      { rank: 2, name: "Hermes", ticker: "RMS", country: "France", about: "Sells Hermes bags and other luxury goods." },
       { rank: 3, name: "Inditex (Zara)", ticker: "ITX", country: "Spain", about: "Sells fast fashion at Zara, Bershka, and Massimo Dutti." },
       { rank: 4, name: "Fast Retailing (Uniqlo)", ticker: "9983", country: "Japan", about: "Sells simple everyday clothes at Uniqlo and GU." },
       { rank: 5, name: "Nike", ticker: "NKE", country: "USA", about: "Makes sports shoes and sportswear." },
@@ -58,16 +58,16 @@ var groups = [
     label: "住",
     english: "Housing",
     companies: [
-      { rank: 1, name: "D.R. Horton", ticker: "DHI", country: "USA", about: "Builds homes across America." },
-      { rank: 2, name: "Lennar", ticker: "LEN", country: "USA", about: "Builds homes across America." },
-      { rank: 3, name: "PulteGroup", ticker: "PHM", country: "USA", about: "Builds homes across America." },
-      { rank: 4, name: "NVR", ticker: "NVR", country: "USA", about: "Builds homes across America." },
-      { rank: 5, name: "Daiwa House", ticker: "1925", country: "Japan", about: "Builds homes across Japan." },
-      { rank: 6, name: "Sekisui House", ticker: "1928", country: "Japan", about: "Builds homes across Japan." },
-      { rank: 7, name: "Toll Brothers", ticker: "TOL", country: "USA", about: "Builds luxury homes across America." },
-      { rank: 8, name: "Barratt Redrow", ticker: "BTRW", country: "UK", about: "Builds homes across the UK." },
-      { rank: 9, name: "Persimmon", ticker: "PSN", country: "UK", about: "Builds homes across the UK." },
-      { rank: 10, name: "Taylor Wimpey", ticker: "TW", country: "UK", about: "Builds homes across the UK." }    
+      { rank: 1, name: "D.R. Horton", ticker: "DHI", symbol: "DHI", country: "USA", about: "Builds homes across America." },
+      { rank: 2, name: "Lennar", ticker: "LEN", symbol: "LEN", country: "USA", about: "Builds homes across America." },
+      { rank: 3, name: "PulteGroup", ticker: "PHM", symbol: "PHM", country: "USA", about: "Builds homes across America." },
+      { rank: 4, name: "NVR", ticker: "NVR", symbol: "NVR", country: "USA", about: "Builds homes across America." },
+      { rank: 5, name: "Daiwa House", ticker: "1925", symbol: "1925.T", country: "Japan", about: "Builds homes across Japan." },
+      { rank: 6, name: "Sekisui House", ticker: "1928", symbol: "1928.T", country: "Japan", about: "Builds homes across Japan." },
+      { rank: 7, name: "Toll Brothers", ticker: "TOL", symbol: "TOL", country: "USA", about: "Builds luxury homes across America." },
+      { rank: 8, name: "Barratt Redrow", ticker: "BTRW", symbol: "BTRW.L", country: "UK", about: "Builds homes across the UK." },
+      { rank: 9, name: "Persimmon", ticker: "PSN", symbol: "PSN.L", country: "UK", about: "Builds homes across the UK." },
+      { rank: 10, name: "Taylor Wimpey", ticker: "TW", symbol: "TW.L", country: "UK", about: "Builds homes across the UK." }    
     ]
   },
   {

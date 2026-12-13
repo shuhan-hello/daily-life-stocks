@@ -7,30 +7,6 @@ function findGroup(groupId) {
   }
 }
 
-// Yahoo's lookup name. Some countries need an extra code after the ticker.
-var quoteSymbols = {
-  "KO": "KO",
-  "600519": "600519.SS",
-  "NESN": "NESN.SW",
-  "PEP": "PEP",
-  "ABI": "ABI.BR",
-  "MNST": "MNST",
-  "MDLZ": "MDLZ",
-  "9633": "9633.HK",
-  "DGE": "DGE.L",
-  "CCEP": "CCEP",
-  "DHI": "DHI",
-  "LEN": "LEN",
-  "PHM": "PHM",
-  "NVR": "NVR",
-  "1925": "1925.T",
-  "1928": "1928.T",
-  "TOL": "TOL",
-  "BTRW": "BTRW.L",
-  "PSN": "PSN.L",
-  "TW": "TW.L"
-};
-
 // So an old reply cannot draw on a list the user already left.
 var quoteRequest = 0;
 
@@ -59,8 +35,8 @@ function makeCompanyItem(company) {
   item.appendChild(meta);
   item.appendChild(about);
 
-  // Test companies have no real ticker here, so they get no graph.
-  if (quoteSymbols[company.ticker]) {
+  // A company gets a graph only when data.js gives it a Yahoo symbol.
+  if (company.symbol) {
     var quote = document.createElement("div");
     quote.className = "quote loading";
     quote.textContent = "…";
@@ -260,7 +236,7 @@ function fillQuote(slot, company, result, requestId) {
 
 // Ask the helper in server.py for the price history, then draw it.
 function loadQuote(company, slot, requestId) {
-  var symbol = quoteSymbols[company.ticker];
+  var symbol = company.symbol;
   var url = "/api/chart?symbol=" + encodeURIComponent(symbol);
 
   fetch(url)
@@ -284,6 +260,10 @@ function loadQuote(company, slot, requestId) {
 // Show the companies for the button that was clicked.
 function showGroup(groupId) {
   var group = findGroup(groupId);
+
+  // A button with no matching group should do nothing.
+  if (!group) return;
+
   var list = document.getElementById("company-list");
   var title = document.getElementById("list-title");
   var buttons = document.querySelectorAll(".group-button");
