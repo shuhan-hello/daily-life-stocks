@@ -18,7 +18,17 @@ var quoteSymbols = {
   "MDLZ": "MDLZ",
   "9633": "9633.HK",
   "DGE": "DGE.L",
-  "CCEP": "CCEP"
+  "CCEP": "CCEP",
+  "DHI": "DHI",
+  "LEN": "LEN",
+  "PHM": "PHM",
+  "NVR": "NVR",
+  "1925": "1925.T",
+  "1928": "1928.T",
+  "TOL": "TOL",
+  "BTRW": "BTRW.L",
+  "PSN": "PSN.L",
+  "TW": "TW.L"
 };
 
 // So an old reply cannot draw on a list the user already left.

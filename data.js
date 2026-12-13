@@ -58,8 +58,16 @@ var groups = [
     label: "住",
     english: "Housing",
     companies: [
-      { rank: 1, name: "Test Home Co", ticker: "THOM", country: "USA", about: "Builds test homes." },
-      { rank: 2, name: "Test Roof Co", ticker: "TROF", country: "Canada", about: "Makes test roofs." }
+      { rank: 1, name: "D.R. Horton", ticker: "DHI", country: "USA", about: "Builds homes across America." },
+      { rank: 2, name: "Lennar", ticker: "LEN", country: "USA", about: "Builds homes across America." },
+      { rank: 3, name: "PulteGroup", ticker: "PHM", country: "USA", about: "Builds homes across America." },
+      { rank: 4, name: "NVR", ticker: "NVR", country: "USA", about: "Builds homes across America." },
+      { rank: 5, name: "Daiwa House", ticker: "1925", country: "Japan", about: "Builds homes across Japan." },
+      { rank: 6, name: "Sekisui House", ticker: "1928", country: "Japan", about: "Builds homes across Japan." },
+      { rank: 7, name: "Toll Brothers", ticker: "TOL", country: "USA", about: "Builds luxury homes across America." },
+      { rank: 8, name: "Barratt Redrow", ticker: "BTRW", country: "UK", about: "Builds homes across the UK." },
+      { rank: 9, name: "Persimmon", ticker: "PSN", country: "UK", about: "Builds homes across the UK." },
+      { rank: 10, name: "Taylor Wimpey", ticker: "TW", country: "UK", about: "Builds homes across the UK." }    
     ]
   },
   {
